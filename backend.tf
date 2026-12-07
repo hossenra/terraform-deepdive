@@ -2,7 +2,7 @@
 
 terraform {
   backend "s3" {
-    bucket       = "nure-64573-bucket-123"
+    bucket       = "razibul-tfstate-614091684541"
     key          = "terraform-launchpad/dev/terraform.tfstate"
     region       = "us-west-2"
     encrypt      = true
